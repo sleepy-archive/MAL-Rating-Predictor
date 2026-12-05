@@ -17,7 +17,7 @@
 
 ## 🎬 The Premise
 
-Everyone on MyAnimeList rates differently—some hand out `9`s like free promo stickers, while harsh critics guard their `8`s like treasure. Standard collaborative filtering struggles to separate **user rating bias** from **genre/format preferences** and **community hype**.
+Everyone on MyAnimeList rates differently—some hand out `9`s like free promo stickers (might be me tee-hee !!), while harsh critics guard their `8`s like treasure. Standard collaborative filtering struggles to separate **user rating bias** from **genre/format preferences** and **community hype**.
 
 **MGT-MoE** solves 1–10 anime rating prediction by combining bipartite user–anime graph propagation, pretrained language embeddings, feature-level self-attention, and a low-rank Cross-Mixture-of-Experts (Cross-MoE) head—beating collaborative filtering and XGBoost baselines across **1,000,028 ratings**.
 
